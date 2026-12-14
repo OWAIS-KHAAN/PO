@@ -24,7 +24,7 @@ Follow [GOOGLE_SHEETS_SETUP.md](./GOOGLE_SHEETS_SETUP.md) to create a service ac
 - Technical and analytics skills: `src/data/skills.ts`, `src/data/analytics-skills.ts`
 - Experience, projects, education, and certifications: separate files in `src/data/`
 - Profile image: `public/images/owais-khan.png`
-- CV PDF and accessible text transcript: `public/cv/`
+- CV PDF: `public/cv/muhammad-owais-khan-cv.pdf`
 
 The downloadable CV PDF is the source supplied by Muhammad Owais Khan. Its work and project summaries are reflected in the corresponding portfolio sections; employment dates were not listed in that CV.
 
